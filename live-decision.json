@@ -1,0 +1,8 @@
+{
+  "decision": "Review evidence",
+  "next_step": "Inspect the successful run and independently verify required tests and release checks.",
+  "can_claim_release_ready": false,
+  "source": "https://github.com/luxedigitalnest/bittensor-observer/actions/runs/52375517298",
+  "evidence_as_of": "2026-12-28T22:50:07.979687+00:00",
+  "scope": "luxedigitalnest/bittensor-observer"
+}

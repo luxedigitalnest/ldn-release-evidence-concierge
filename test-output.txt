@@ -1,0 +1,15 @@
+test_pending_and_failure (test_agent.AgentTests.test_pending_and_failure) ... ok
+test_success_not_release_readiness (test_agent.AgentTests.test_success_not_release_readiness) ... ok
+test_fixture_connector_read_paths (test_evidence.EvidenceTests.test_fixture_connector_read_paths) ... ok
+test_no_other_owner_or_path (test_evidence.EvidenceTests.test_no_other_owner_or_path) ... ok
+test_no_run (test_evidence.EvidenceTests.test_no_run) ... ok
+test_other_branch_cannot_override_failure (test_evidence.EvidenceTests.test_other_branch_cannot_override_failure) ... ok
+test_pending (test_evidence.EvidenceTests.test_pending) ... ok
+test_private_guard (test_evidence.EvidenceTests.test_private_guard) ... ok
+test_head (test_server.ServerTests.test_head) ... ok
+test_only_demo_served (test_server.ServerTests.test_only_demo_served) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.560s
+
+OK
