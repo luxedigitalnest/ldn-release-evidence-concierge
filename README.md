@@ -11,7 +11,7 @@ A small personal, deterministic QA agent by LuxeDigitalNest. It collects read-on
 
 ## Live evidence
 
-On December 28, 2026, the agent ran on a Fly.io Sprite with a custom API connector restricted to public-only GitHub access. Both live runs retrieved actual public data. The second run is captured in `live-sprite-output.txt`, `live-evidence.json` and `live-decision.json`. The HTML demo is a recorded snapshot; the live collection command below refreshes evidence. [Watch the 34-second demo](release-evidence-demo.mp4). Results are not a guarantee of application or release quality. No generative model was used for the recommendation logic.
+On December 28, 2026, the agent ran on a Fly.io Sprite with a custom API connector restricted to public-only GitHub access. Both live runs retrieved actual public data. The second run is captured in `live-sprite-output.txt`, `live-evidence.json` and `live-decision.json`. The HTML demo is a recorded snapshot; the live collection command below refreshes evidence. [Watch the 50-second narrated demo](release-evidence-demo-narrated.mp4). The narrated demo uses local synthetic speech and recorded real execution evidence. [Public Sprite demo](https://ldn-release-evidence-caqmv.sprites.app/) (limited welcome credit, may stop after expiry); [static evidence mirror](https://luxedigitalnest.github.io/ldn-release-evidence-concierge/) is intended as a persistent fallback. Results are not a guarantee of application or release quality. No generative model was used for the recommendation logic.
 
 ## Reproduce locally
 
